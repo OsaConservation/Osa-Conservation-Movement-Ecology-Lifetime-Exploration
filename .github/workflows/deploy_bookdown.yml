@@ -2,7 +2,7 @@ name: scheduleRenderbook
 on:
   push:
   schedule:
-    - cron: "5 5 * * 1"
+    - cron: "5 5 * * *"
 # Cancel previous runs if new one is triggered
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
