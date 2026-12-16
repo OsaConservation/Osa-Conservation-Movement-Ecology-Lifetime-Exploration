@@ -10,7 +10,7 @@ concurrency:
 jobs:
   bookdown:
     name: Render-Book
-    runs-on: macos-latest
+    runs-on: macos-13
     env:
       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
     steps:
